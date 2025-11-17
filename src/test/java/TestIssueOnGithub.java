@@ -15,7 +15,7 @@ import static io.qameta.allure.Allure.step;
 public class TestIssueOnGithub {
 
     private static final String REPOSITORY = "NikitaKozhevnikov19/Practice-with-Allure";
-    private static final String BUG_TYPE = "invalid"; // изменили на новую метку
+    private static final String BUG_TYPE = "invalid"; 
 
     @BeforeAll
     public static void init() {
