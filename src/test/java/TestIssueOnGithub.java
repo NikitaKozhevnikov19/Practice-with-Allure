@@ -83,8 +83,8 @@ public class TestIssueOnGithub {
     @Feature("Issue в репозитории")
     @Story("Создание и проверка Issue")
     void testAllureWithSteps() {
-        open("https://github.com/" + REPOSITORY);
         AllureSteps allureSteps = new AllureSteps();
+        allureSteps.openRepository("https://github.com/" + REPOSITORY);
         allureSteps.takeScreenshot("После открытия репозитория");
         allureSteps.clickIssuesTab();
         allureSteps.checkIssueTitle();
